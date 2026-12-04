@@ -1,0 +1,410 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acceso Rápido — EmprendeX</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d699d71770aefc3f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#059669',
+        'on-success': '#1C1C1C',
+        'success-container': '#D1FAE5',
+        'on-success-container': '#065F46',
+        'yape': '#742284',
+        'on-yape': '#FFFFFF',
+        'yape-container': '#F3E8FF',
+        'on-yape-container': '#581C87',
+        'plin': '#0D9488',
+        'on-plin': '#1D1D1D',
+        'plin-container': '#CCFBF1',
+        'on-plin-container': '#115E59',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#00236F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1E3A8A',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#555D7E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D0D8FF',
+        'light-on-secondary-container': '#111A37',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F4F5F9',
+        'light-on-background': '#1A1B21',
+        'light-surface': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8F9FC',
+        'light-surface-container': '#EEEDF4',
+        'light-surface-container-high': '#E5E7F0',
+        'light-on-surface': '#1A1B21',
+        'light-on-surface-variant': '#444651',
+        'light-outline': '#757682',
+        'light-outline-variant': '#C5C5D3',
+        'dark-primary': '#B6C4FF',
+        'dark-on-primary': '#05297A',
+        'dark-primary-container': '#1E3A8A',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#BDC5EB',
+        'dark-on-secondary': '#262F4D',
+        'dark-secondary-container': '#3D4565',
+        'dark-on-secondary-container': '#EFF0FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121318',
+        'dark-on-background': '#E3E1E9',
+        'dark-surface': '#1A1B21',
+        'dark-surface-container-lowest': '#0D0E13',
+        'dark-surface-container-low': '#1A1B21',
+        'dark-surface-container': '#24252D',
+        'dark-surface-container-high': '#2F303A',
+        'dark-on-surface': '#E3E1E9',
+        'dark-on-surface-variant': '#C5C5D3',
+        'dark-outline': '#8F909D',
+        'dark-outline-variant': '#444651',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&amp;family=Mulish:wght@700;800&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body">
+  <div class="min-h-screen w-full max-w-[390px] mx-auto bg-light-background flex flex-col justify-between px-page-margin py-gutter-lg gap-gutter-lg">
+
+    <!-- Top status bar -->
+    <header class="flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-10 h-10 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">storefront</span>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-md text-light-on-surface leading-tight" data-design-text-token="title-md">EmprendeX</span>
+          <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Bodega Don Pepe • Lima</span>
+        </div>
+      </div>
+
+      <button id="conn-toggle" type="button" data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm inline-flex items-center gap-gutter-xs transition-colors duration-state-change">
+        <span id="conn-dot" class="w-2 h-2 rounded-full bg-success"></span>
+        <span id="conn-text" data-design-text-token="label-sm">En línea</span>
+      </button>
+    </header>
+
+    <!-- Main Auth Card -->
+    <main class="flex flex-col gap-gutter-lg my-auto">
+      <section class="rounded-lg bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h1 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Cambio de turno</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Elige tu perfil e ingresa tu PIN de 4 dígitos para abrir caja.</p>
+        </div>
+
+        <!-- Role selector -->
+        <div class="grid grid-cols-2 gap-gutter-sm" role="radiogroup" aria-label="Selector de rol">
+          <button type="button" data-role="Dueño" aria-pressed="true" class="role-btn min-h-[52px] rounded-md bg-light-primary text-light-on-primary border border-light-primary px-gutter-md py-gutter-sm flex items-center justify-center gap-gutter-xs font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">shield_person</span>
+            <span data-design-text-token="label-lg">Dueño</span>
+          </button>
+          <button type="button" data-role="Cajero" aria-pressed="false" class="role-btn min-h-[52px] rounded-md bg-light-surface-container-low text-light-on-surface border border-light-outline-variant px-gutter-md py-gutter-sm flex items-center justify-center gap-gutter-xs font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">point_of_sale</span>
+            <span data-design-text-token="label-lg">Cajero</span>
+          </button>
+        </div>
+
+        <!-- Phone input -->
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="phone-input" class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Número de celular</label>
+          <div class="flex items-center gap-gutter-sm rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md min-h-[48px]">
+            <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">+51</span>
+            <input id="phone-input" type="tel" value="987 654 321" class="w-full bg-transparent border-0 p-0 font-mono text-title-md text-light-on-surface tabular-nums focus:ring-0" aria-label="Número de celular">
+          </div>
+        </div>
+
+        <!-- PIN Display -->
+        <div class="flex flex-col gap-gutter-xs items-center py-gutter-xs">
+          <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">PIN de acceso (4 dígitos)</span>
+          <div id="pin-dots" class="flex items-center justify-center gap-gutter-md py-gutter-xs" aria-live="polite">
+            <span class="pin-dot w-4 h-4 rounded-full border-2 border-light-outline bg-transparent"></span>
+            <span class="pin-dot w-4 h-4 rounded-full border-2 border-light-outline bg-transparent"></span>
+            <span class="pin-dot w-4 h-4 rounded-full border-2 border-light-outline bg-transparent"></span>
+            <span class="pin-dot w-4 h-4 rounded-full border-2 border-light-outline bg-transparent"></span>
+          </div>
+          <p id="pin-feedback" class="font-label text-label-sm text-light-error hidden" data-design-text-token="label-sm">PIN incorrecto. Usa 1234 para la demo.</p>
+        </div>
+
+        <!-- Numeric PIN Keypad -->
+        <div class="grid grid-cols-3 gap-gutter-sm">
+          <button type="button" data-key="1" class="pin-key min-h-[52px] rounded-md bg-light-surface-container-low border border-light-outline-variant font-headline text-headline-md text-light-on-surface tabular-nums active:scale-95 transition-transform duration-state-change">1</button>
+          <button type="button" data-key="2" class="pin-key min-h-[52px] rounded-md bg-light-surface-container-low border border-light-outline-variant font-headline text-headline-md text-light-on-surface tabular-nums active:scale-95 transition-transform duration-state-change">2</button>
+          <button type="button" data-key="3" class="pin-key min-h-[52px] rounded-md bg-light-surface-container-low border border-light-outline-variant font-headline text-headline-md text-light-on-surface tabular-nums active:scale-95 transition-transform duration-state-change">3</button>
+          <button type="button" data-key="4" class="pin-key min-h-[52px] rounded-md bg-light-surface-container-low border border-light-outline-variant font-headline text-headline-md text-light-on-surface tabular-nums active:scale-95 transition-transform duration-state-change">4</button>
+          <button type="button" data-key="5" class="pin-key min-h-[52px] rounded-md bg-light-surface-container-low border border-light-outline-variant font-headline text-headline-md text-light-on-surface tabular-nums active:scale-95 transition-transform duration-state-change">5</button>
+          <button type="button" data-key="6" class="pin-key min-h-[52px] rounded-md bg-light-surface-container-low border border-light-outline-variant font-headline text-headline-md text-light-on-surface tabular-nums active:scale-95 transition-transform duration-state-change">6</button>
+          <button type="button" data-key="7" class="pin-key min-h-[52px] rounded-md bg-light-surface-container-low border border-light-outline-variant font-headline text-headline-md text-light-on-surface tabular-nums active:scale-95 transition-transform duration-state-change">7</button>
+          <button type="button" data-key="8" class="pin-key min-h-[52px] rounded-md bg-light-surface-container-low border border-light-outline-variant font-headline text-headline-md text-light-on-surface tabular-nums active:scale-95 transition-transform duration-state-change">8</button>
+          <button type="button" data-key="9" class="pin-key min-h-[52px] rounded-md bg-light-surface-container-low border border-light-outline-variant font-headline text-headline-md text-light-on-surface tabular-nums active:scale-95 transition-transform duration-state-change">9</button>
+          <button type="button" id="pin-clear" class="min-h-[52px] rounded-md bg-light-surface-container text-light-on-surface-variant font-label text-label-sm active:scale-95 transition-transform duration-state-change">Limpiar</button>
+          <button type="button" data-key="0" class="pin-key min-h-[52px] rounded-md bg-light-surface-container-low border border-light-outline-variant font-headline text-headline-md text-light-on-surface tabular-nums active:scale-95 transition-transform duration-state-change">0</button>
+          <button type="button" id="pin-back" aria-label="Borrar dígito" class="min-h-[52px] rounded-md bg-light-surface-container text-light-on-surface inline-flex items-center justify-center active:scale-95 transition-transform duration-state-change">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">backspace</span>
+          </button>
+        </div>
+
+        <!-- Quick Demo Login Button -->
+        <a href="../pos-vender/VenderPOS.html" id="demo-login-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="min-h-12 w-full px-gutter-lg py-gutter-md rounded-md bg-light-primary text-light-on-primary font-label text-label-lg inline-flex items-center justify-center gap-gutter-sm transition-colors duration-state-change hover:bg-light-primary-container active:scale-95">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">bolt</span>
+          <span data-design-text-token="label-lg">Acceso rápido demo: PIN 1234</span>
+        </a>
+
+        <button id="open-onboarding-btn" type="button" class="min-h-11 w-full px-gutter-md rounded-md bg-light-surface-container border border-light-outline-variant text-light-primary font-label text-label-lg inline-flex items-center justify-center gap-gutter-xs hover:bg-light-surface-container-high active:scale-95">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">lock_open</span>
+          <span>Abrir Caja / Primer Uso (S/ 50.00)</span>
+        </button>
+      </section>
+    </main>
+
+    <!-- Onboarding & Opening Cash Modal (2 Steps) -->
+    <div id="onboarding-modal" class="hidden fixed inset-0 z-50 bg-light-on-surface/50 flex items-end justify-center">
+      <div class="w-full max-w-[390px] rounded-t-xl bg-light-surface p-gutter-xl flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <div class="flex flex-col">
+            <span id="ob-step-label" class="font-label text-label-sm text-light-primary">Paso 1 de 2</span>
+            <h2 id="ob-title" class="font-headline text-headline-md text-light-on-surface">Configura tu bodega</h2>
+          </div>
+          <button id="close-ob-btn" type="button" aria-label="Cerrar" class="w-9 h-9 rounded-full bg-light-surface-container inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <!-- Step 1 -->
+        <div id="ob-step-1" class="flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="ob-store-name" class="font-label text-label-sm text-light-on-surface-variant">Nombre de la bodega</label>
+            <input id="ob-store-name" type="text" value="Bodega Don Pepe" class="rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface">
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface-variant">Productos frecuentes (elige 4 a 6)</span>
+            <div class="flex flex-wrap gap-gutter-xs">
+              <button type="button" class="ob-prod px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-primary font-label text-label-sm border border-light-primary">Pan</button>
+              <button type="button" class="ob-prod px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-primary font-label text-label-sm border border-light-primary">Gaseosa</button>
+              <button type="button" class="ob-prod px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-primary font-label text-label-sm border border-light-primary">Arroz 1kg</button>
+              <button type="button" class="ob-prod px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-primary font-label text-label-sm border border-light-primary">Leche</button>
+              <button type="button" class="ob-prod px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-primary font-label text-label-sm border border-light-primary">Menú</button>
+              <button type="button" class="ob-prod px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface font-label text-label-sm border border-light-outline-variant">Huevos</button>
+            </div>
+          </div>
+          <button id="ob-next-btn" type="button" class="min-h-12 w-full rounded-md bg-light-primary text-light-on-primary font-label text-label-lg">Siguiente: Saldo Inicial</button>
+        </div>
+
+        <!-- Step 2 -->
+        <div id="ob-step-2" class="hidden flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="ob-opening-cash" class="font-label text-label-sm text-light-on-surface-variant">Saldo Inicial en Efectivo (sencillo para vueltos)</label>
+            <input id="ob-opening-cash" type="number" step="0.50" value="50.00" class="rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-md font-display text-display-lg-mobile text-light-primary tabular-nums">
+          </div>
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <button id="ob-back-btn" type="button" class="min-h-12 rounded-md bg-light-surface-container border border-light-outline-variant text-light-on-surface font-label text-label-lg">Atrás</button>
+            <a href="../pos-vender/VenderPOS.html" id="ob-finish-btn" class="min-h-12 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg inline-flex items-center justify-center">Abrir Caja Hoy</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer note -->
+    <footer class="text-center">
+      <p class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">
+        Turno tarde • Caja N° 1 • Datos locales cifrados
+      </p>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      let pin = '';
+      let activeRole = 'Dueño';
+      let isOnline = true;
+
+      const dots = document.querySelectorAll('.pin-dot');
+      const feedback = document.getElementById('pin-feedback');
+      const roleBtns = document.querySelectorAll('.role-btn');
+      const connToggle = document.getElementById('conn-toggle');
+      const connDot = document.getElementById('conn-dot');
+      const connText = document.getElementById('conn-text');
+
+      function updateDots() {
+        dots.forEach((dot, idx) => {
+          if (idx < pin.length) {
+            dot.classList.remove('bg-transparent', 'border-light-outline');
+            dot.classList.add('bg-light-primary', 'border-light-primary');
+          } else {
+            dot.classList.add('bg-transparent', 'border-light-outline');
+            dot.classList.remove('bg-light-primary', 'border-light-primary');
+          }
+        });
+      }
+
+      function saveRole(role) {
+        try { localStorage.setItem('emprendex_role', role); } catch (e) {}
+      }
+
+      roleBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeRole = btn.dataset.role;
+          saveRole(activeRole);
+          roleBtns.forEach(b => {
+            const selected = b.dataset.role === activeRole;
+            b.setAttribute('aria-pressed', selected ? 'true' : 'false');
+            if (selected) {
+              b.className = 'role-btn min-h-[52px] rounded-md bg-light-primary text-light-on-primary border border-light-primary px-gutter-md py-gutter-sm flex items-center justify-center gap-gutter-xs font-label text-label-lg transition-colors duration-state-change';
+            } else {
+              b.className = 'role-btn min-h-[52px] rounded-md bg-light-surface-container-low text-light-on-surface border border-light-outline-variant px-gutter-md py-gutter-sm flex items-center justify-center gap-gutter-xs font-label text-label-lg transition-colors duration-state-change';
+            }
+          });
+        });
+      });
+
+      document.querySelectorAll('.pin-key').forEach(btn => {
+        btn.addEventListener('click', () => {
+          if (pin.length >= 4) return;
+          feedback.classList.add('hidden');
+          pin += btn.dataset.key;
+          updateDots();
+          if (pin.length === 4) {
+            if (pin === '1234') {
+              saveRole(activeRole);
+              window.location.href = '../pos-vender/VenderPOS.html';
+            } else {
+              feedback.classList.remove('hidden');
+              setTimeout(() => { pin = ''; updateDots(); }, 600);
+            }
+          }
+        });
+      });
+
+      document.getElementById('pin-back').addEventListener('click', () => {
+        pin = pin.slice(0, -1);
+        feedback.classList.add('hidden');
+        updateDots();
+      });
+
+      document.getElementById('pin-clear').addEventListener('click', () => {
+        pin = '';
+        feedback.classList.add('hidden');
+        updateDots();
+      });
+
+      connToggle.addEventListener('click', () => {
+        isOnline = !isOnline;
+        if (isOnline) {
+          connToggle.className = 'px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm inline-flex items-center gap-gutter-xs transition-colors duration-state-change';
+          connDot.className = 'w-2 h-2 rounded-full bg-success';
+          connText.textContent = 'En línea';
+        } else {
+          connToggle.className = 'px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-label text-label-sm inline-flex items-center gap-gutter-xs transition-colors duration-state-change';
+          connDot.className = 'w-2 h-2 rounded-full bg-warning';
+          connText.textContent = 'Modo Offline';
+        }
+      });
+
+      const obModal = document.getElementById('onboarding-modal');
+      const obStep1 = document.getElementById('ob-step-1');
+      const obStep2 = document.getElementById('ob-step-2');
+      const obStepLabel = document.getElementById('ob-step-label');
+      const obTitle = document.getElementById('ob-title');
+
+      document.getElementById('open-onboarding-btn').addEventListener('click', () => obModal.classList.remove('hidden'));
+      document.getElementById('close-ob-btn').addEventListener('click', () => obModal.classList.add('hidden'));
+      document.getElementById('ob-next-btn').addEventListener('click', () => {
+        obStep1.classList.add('hidden');
+        obStep2.classList.remove('hidden');
+        obStepLabel.textContent = 'Paso 2 de 2';
+        obTitle.textContent = 'Saldo inicial en caja';
+      });
+      document.getElementById('ob-back-btn').addEventListener('click', () => {
+        obStep2.classList.add('hidden');
+        obStep1.classList.remove('hidden');
+        obStepLabel.textContent = 'Paso 1 de 2';
+        obTitle.textContent = 'Configura tu bodega';
+      });
+      document.querySelectorAll('.ob-prod').forEach(btn => {
+        btn.addEventListener('click', () => {
+          btn.classList.toggle('bg-light-secondary-container');
+          btn.classList.toggle('text-light-primary');
+          btn.classList.toggle('border-light-primary');
+          btn.classList.toggle('bg-light-surface-container');
+          btn.classList.toggle('text-light-on-surface');
+          btn.classList.toggle('border-light-outline-variant');
+        });
+      });
+      document.getElementById('ob-finish-btn').addEventListener('click', () => {
+        const val = parseFloat(document.getElementById('ob-opening-cash').value) || 50;
+        try { localStorage.setItem('emprendex_opening_cash', val.toFixed(2)); } catch (e) {}
+      });
+    })();
+  </script>
+
+
+</body></html>

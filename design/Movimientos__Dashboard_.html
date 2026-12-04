@@ -1,0 +1,386 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movimientos — EmprendeX</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d699d71770aefc3f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#059669',
+        'on-success': '#1C1C1C',
+        'success-container': '#D1FAE5',
+        'on-success-container': '#065F46',
+        'yape': '#742284',
+        'on-yape': '#FFFFFF',
+        'yape-container': '#F3E8FF',
+        'on-yape-container': '#581C87',
+        'plin': '#0D9488',
+        'on-plin': '#1D1D1D',
+        'plin-container': '#CCFBF1',
+        'on-plin-container': '#115E59',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#00236F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1E3A8A',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#555D7E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D0D8FF',
+        'light-on-secondary-container': '#111A37',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F4F5F9',
+        'light-on-background': '#1A1B21',
+        'light-surface': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8F9FC',
+        'light-surface-container': '#EEEDF4',
+        'light-surface-container-high': '#E5E7F0',
+        'light-on-surface': '#1A1B21',
+        'light-on-surface-variant': '#444651',
+        'light-outline': '#757682',
+        'light-outline-variant': '#C5C5D3',
+        'dark-primary': '#B6C4FF',
+        'dark-on-primary': '#05297A',
+        'dark-primary-container': '#1E3A8A',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#BDC5EB',
+        'dark-on-secondary': '#262F4D',
+        'dark-secondary-container': '#3D4565',
+        'dark-on-secondary-container': '#EFF0FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121318',
+        'dark-on-background': '#E3E1E9',
+        'dark-surface': '#1A1B21',
+        'dark-surface-container-lowest': '#0D0E13',
+        'dark-surface-container-low': '#1A1B21',
+        'dark-surface-container': '#24252D',
+        'dark-surface-container-high': '#2F303A',
+        'dark-on-surface': '#E3E1E9',
+        'dark-on-surface-variant': '#C5C5D3',
+        'dark-outline': '#8F909D',
+        'dark-outline-variant': '#444651',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&amp;family=Mulish:wght@700;800&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body">
+  <div class="min-h-screen w-full max-w-[390px] mx-auto bg-light-background flex flex-col">
+
+    <!-- Fixed Top Header (Shell Parity) -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm min-w-0">
+        <div class="w-9 h-9 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">storefront</span>
+        </div>
+        <div class="flex flex-col min-w-0">
+          <span class="font-headline text-title-md text-light-on-surface truncate" data-design-text-token="title-md">Bodega Don Pepe</span>
+          <a href="../login-acceso/AccesoRapido.html" class="font-label text-label-sm text-light-primary inline-flex items-center gap-gutter-xs" data-design-text-token="label-sm">
+            <span id="active-role">Dueño</span>
+            <span class="material-symbols-outlined text-label-sm" aria-hidden="true">swap_horiz</span>
+          </a>
+        </div>
+      </div>
+
+      <button id="conn-toggle" type="button" data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm inline-flex items-center gap-gutter-xs shrink-0">
+        <span id="conn-dot" class="w-2 h-2 rounded-full bg-success"></span>
+        <span id="conn-text" data-design-text-token="label-sm">En línea</span>
+      </button>
+    </header>
+
+    <!-- Main Dashboard Content -->
+    <main class="flex-1 px-page-margin pt-gutter-md pb-[92px] flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <h1 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Movimientos de hoy</h1>
+        <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">121 ops</span>
+      </div>
+
+      <!-- Total Vendido Hero Card -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Total Vendido</span>
+          <span class="px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm">+14% vs ayer</span>
+        </div>
+        <p class="font-display text-display-lg-mobile text-light-primary tabular-nums" data-design-text-token="display-lg-mobile">S/ 1,344.50</p>
+        <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-xs border-t border-light-outline-variant">
+          <div class="flex flex-col">
+            <span class="font-label text-label-sm text-light-on-surface-variant">Efectivo</span>
+            <span class="font-title text-title-md text-light-on-surface tabular-nums">S/ 680.00</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-label text-label-sm text-light-on-surface-variant">Yape</span>
+            <span class="font-title text-title-md text-yape tabular-nums">S/ 432.50</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-label text-label-sm text-light-on-surface-variant">Plin</span>
+            <span class="font-title text-title-md text-on-plin-container tabular-nums">S/ 232.00</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-label text-label-sm text-light-on-surface-variant">Gastos Caja Chica</span>
+            <span class="font-title text-title-md text-light-error tabular-nums">-S/ 45.00</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Estimated Profit Card -->
+      <article class="rounded-lg bg-success-container border border-success p-gutter-md flex items-center justify-between gap-gutter-sm">
+        <div class="flex flex-col">
+          <span class="font-label text-label-sm text-on-success-container">Ganancia Estimada del Día</span>
+          <span class="font-body text-label-sm text-on-success-container">Margen promedio 23.2% según catálogo</span>
+        </div>
+        <span class="font-headline text-headline-lg text-on-success-container tabular-nums">S/ 312.40</span>
+      </article>
+
+      <!-- Top 5 Best-Selling Products -->
+      <section class="rounded-lg bg-light-surface border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <h2 class="font-title text-title-md text-light-on-surface">Top 5 Productos de Hoy</h2>
+          <span class="font-label text-label-sm text-light-on-surface-variant">Unidades / Monto</span>
+        </div>
+        <div class="flex flex-col divide-y divide-light-outline-variant">
+          <div class="py-gutter-xs flex items-center justify-between">
+            <span class="font-label text-label-lg text-light-on-surface">1. Menú del día</span>
+            <span class="font-label text-label-sm text-light-primary tabular-nums">19 u. • S/ 228.00</span>
+          </div>
+          <div class="py-gutter-xs flex items-center justify-between">
+            <span class="font-label text-label-lg text-light-on-surface">2. Gaseosa 500ml</span>
+            <span class="font-label text-label-sm text-light-primary tabular-nums">32 u. • S/ 112.00</span>
+          </div>
+          <div class="py-gutter-xs flex items-center justify-between">
+            <span class="font-label text-label-lg text-light-on-surface">3. Pan francés (bolsa)</span>
+            <span class="font-label text-label-sm text-light-primary tabular-nums">48 u. • S/ 96.00</span>
+          </div>
+          <div class="py-gutter-xs flex items-center justify-between">
+            <span class="font-label text-label-lg text-light-on-surface">4. Arroz Costeño 1kg</span>
+            <span class="font-label text-label-sm text-light-primary tabular-nums">14 u. • S/ 67.20</span>
+          </div>
+          <div class="py-gutter-xs flex items-center justify-between">
+            <span class="font-label text-label-lg text-light-on-surface">5. Leche Gloria tarro</span>
+            <span class="font-label text-label-sm text-light-primary tabular-nums">12 u. • S/ 50.40</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Hourly Sales Bar Chart -->
+      <section class="rounded-lg bg-light-surface border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Ventas por hora</h2>
+          <span class="font-label text-label-sm text-light-on-surface-variant">Pico: 12:00 - 14:00</span>
+        </div>
+        <div class="grid grid-cols-6 gap-gutter-sm items-end h-[110px] pt-gutter-sm">
+          <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+            <div class="w-full rounded-t-sm bg-light-secondary-container h-[38%]"></div>
+            <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">8h</span>
+          </div>
+          <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+            <div class="w-full rounded-t-sm bg-light-secondary-container h-[62%]"></div>
+            <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">10h</span>
+          </div>
+          <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+            <div class="w-full rounded-t-sm bg-light-primary h-[92%]"></div>
+            <span class="font-label text-label-sm text-light-primary tabular-nums">12h</span>
+          </div>
+          <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+            <div class="w-full rounded-t-sm bg-light-primary-container h-[75%]"></div>
+            <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">14h</span>
+          </div>
+          <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+            <div class="w-full rounded-t-sm bg-light-secondary-container h-[48%]"></div>
+            <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">16h</span>
+          </div>
+          <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+            <div class="w-full rounded-t-sm bg-light-secondary-container h-[68%]"></div>
+            <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">18h</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Duplicate Alert Banner -->
+      <div class="rounded-md bg-warning-container border border-warning p-gutter-md flex items-start gap-gutter-sm" role="alert">
+        <span class="material-symbols-outlined text-warning shrink-0" aria-hidden="true">warning</span>
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-lg text-on-warning-container">Posible duplicado detectado</span>
+          <p class="font-body text-label-sm text-on-warning-container">El código <span class="font-mono">OP-849190</span> (S/ 15.00) apareció dos veces en los últimos 5 min.</p>
+        </div>
+      </div>
+
+      <!-- Recent Transactions List -->
+      <section class="flex flex-col gap-gutter-sm">
+        <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Transacciones recientes</h2>
+
+        <div id="tx-list" class="flex flex-col gap-gutter-sm">
+          <!-- Item 1 -->
+          <article class="tx-row rounded-md bg-light-surface border border-light-outline-variant p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs min-w-0">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="px-gutter-sm py-0.5 rounded-full bg-yape-container text-on-yape-container font-label text-label-sm">Yape</span>
+                <span class="font-mono text-label-sm text-light-on-surface-variant tabular-nums">OP-849201</span>
+              </div>
+              <span class="font-title text-title-md text-light-on-surface truncate">Abarrotes y Gaseosa</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">14:42 • Cajero</span>
+            </div>
+            <div class="flex flex-col items-end gap-gutter-xs shrink-0">
+              <span class="font-headline text-title-md text-light-on-surface tabular-nums">S/ 24.50</span>
+              <button type="button" class="void-btn font-label text-label-sm text-light-error hover:underline">Anular</button>
+            </div>
+          </article>
+
+          <!-- Item 2 -->
+          <article class="tx-row rounded-md bg-light-surface border border-light-outline-variant p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs min-w-0">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="px-gutter-sm py-0.5 rounded-full bg-plin-container text-on-plin-container font-label text-label-sm">Plin</span>
+                <span class="font-mono text-label-sm text-light-on-surface-variant tabular-nums">OP-512094</span>
+              </div>
+              <span class="font-title text-title-md text-light-on-surface truncate">Menú + Refresco</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">14:35 • Dueño</span>
+            </div>
+            <div class="flex flex-col items-end gap-gutter-xs shrink-0">
+              <span class="font-headline text-title-md text-light-on-surface tabular-nums">S/ 18.00</span>
+              <button type="button" class="void-btn font-label text-label-sm text-light-error hover:underline">Anular</button>
+            </div>
+          </article>
+
+          <!-- Item 3 -->
+          <article class="tx-row rounded-md bg-light-surface border border-light-outline-variant p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs min-w-0">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="px-gutter-sm py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Efectivo</span>
+              </div>
+              <span class="font-title text-title-md text-light-on-surface truncate">Pan + Leche Gloria</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">14:21 • Cajero</span>
+            </div>
+            <div class="flex flex-col items-end gap-gutter-xs shrink-0">
+              <span class="font-headline text-title-md text-light-on-surface tabular-nums">S/ 6.20</span>
+              <button type="button" class="void-btn font-label text-label-sm text-light-error hover:underline">Anular</button>
+            </div>
+          </article>
+
+          <!-- Item 4: Expense -->
+          <article class="tx-row rounded-md bg-light-surface border border-light-outline-variant p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs min-w-0">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="px-gutter-sm py-0.5 rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm">Caja Chica</span>
+              </div>
+              <span class="font-title text-title-md text-light-on-surface truncate">Compra de hielo y bolsas</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">13:10 • Dueño</span>
+            </div>
+            <div class="flex flex-col items-end gap-gutter-xs shrink-0">
+              <span class="font-headline text-title-md text-light-error tabular-nums">-S/ 15.00</span>
+              <button type="button" class="void-btn font-label text-label-sm text-light-error hover:underline">Anular</button>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Fixed Bottom Navigation Bar (4 Tabs) -->
+    <nav class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] z-30 bg-light-surface border-t border-light-outline-variant px-gutter-sm py-gutter-xs grid grid-cols-4 gap-gutter-xs" aria-label="Navegación principal">
+      <a href="../pos-vender/VenderPOS.html" class="min-h-[56px] rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low flex flex-col items-center justify-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">point_of_sale</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Vender</span>
+      </a>
+      <a href="../movimientos/Movimientos.html" aria-current="page" class="min-h-[56px] rounded-md bg-light-secondary-container text-light-primary flex flex-col items-center justify-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">receipt_long</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Movimientos</span>
+      </a>
+      <a href="../cuadre-caja/CuadreCaja.html" class="min-h-[56px] rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low flex flex-col items-center justify-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">account_balance_wallet</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Cuadre</span>
+      </a>
+      <a href="../mas-reportes/MasReportes.html" class="min-h-[56px] rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low flex flex-col items-center justify-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">grid_view</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Más</span>
+      </a>
+    </nav>
+  </div>
+
+  <script>
+    (function () {
+      try {
+        const savedRole = localStorage.getItem('emprendex_role');
+        if (savedRole) document.getElementById('active-role').textContent = savedRole;
+      } catch (e) {}
+
+      document.querySelectorAll('.void-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const row = btn.closest('.tx-row');
+          row.classList.add('opacity-50');
+          btn.textContent = 'Anulado';
+          btn.disabled = true;
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

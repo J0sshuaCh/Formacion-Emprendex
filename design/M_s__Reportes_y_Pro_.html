@@ -1,0 +1,501 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Más — EmprendeX</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d699d71770aefc3f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#059669',
+        'on-success': '#1C1C1C',
+        'success-container': '#D1FAE5',
+        'on-success-container': '#065F46',
+        'yape': '#742284',
+        'on-yape': '#FFFFFF',
+        'yape-container': '#F3E8FF',
+        'on-yape-container': '#581C87',
+        'plin': '#0D9488',
+        'on-plin': '#1D1D1D',
+        'plin-container': '#CCFBF1',
+        'on-plin-container': '#115E59',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#00236F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1E3A8A',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#555D7E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D0D8FF',
+        'light-on-secondary-container': '#111A37',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F4F5F9',
+        'light-on-background': '#1A1B21',
+        'light-surface': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8F9FC',
+        'light-surface-container': '#EEEDF4',
+        'light-surface-container-high': '#E5E7F0',
+        'light-on-surface': '#1A1B21',
+        'light-on-surface-variant': '#444651',
+        'light-outline': '#757682',
+        'light-outline-variant': '#C5C5D3',
+        'dark-primary': '#B6C4FF',
+        'dark-on-primary': '#05297A',
+        'dark-primary-container': '#1E3A8A',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#BDC5EB',
+        'dark-on-secondary': '#262F4D',
+        'dark-secondary-container': '#3D4565',
+        'dark-on-secondary-container': '#EFF0FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121318',
+        'dark-on-background': '#E3E1E9',
+        'dark-surface': '#1A1B21',
+        'dark-surface-container-lowest': '#0D0E13',
+        'dark-surface-container-low': '#1A1B21',
+        'dark-surface-container': '#24252D',
+        'dark-surface-container-high': '#2F303A',
+        'dark-on-surface': '#E3E1E9',
+        'dark-on-surface-variant': '#C5C5D3',
+        'dark-outline': '#8F909D',
+        'dark-outline-variant': '#444651',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&amp;family=Mulish:wght@700;800&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body">
+  <div class="min-h-screen w-full max-w-[390px] mx-auto bg-light-background flex flex-col">
+
+    <!-- Fixed Top Header (Shell Parity) -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm min-w-0">
+        <div class="w-9 h-9 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">storefront</span>
+        </div>
+        <div class="flex flex-col min-w-0">
+          <span class="font-headline text-title-md text-light-on-surface truncate" data-design-text-token="title-md">Bodega Don Pepe</span>
+          <a href="../login-acceso/AccesoRapido.html" class="font-label text-label-sm text-light-primary inline-flex items-center gap-gutter-xs" data-design-text-token="label-sm">
+            <span id="active-role">Dueño</span>
+            <span class="material-symbols-outlined text-label-sm" aria-hidden="true">swap_horiz</span>
+          </a>
+        </div>
+      </div>
+
+      <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm shrink-0">Plan Básico</span>
+    </header>
+
+    <!-- Main More Content -->
+    <main class="flex-1 px-page-margin pt-gutter-md pb-[92px] flex flex-col gap-gutter-md">
+
+      <!-- 1. Exportable Daily Report Card -->
+      <article class="rounded-lg bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <h1 class="font-headline text-headline-md text-light-on-surface">Reporte Diario</h1>
+          <span class="font-mono text-label-sm text-light-on-surface-variant">#EMP-9482</span>
+        </div>
+        <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+          <div class="flex justify-between font-body text-body-md">
+            <span class="text-light-on-surface-variant">Total del día (121 ops)</span>
+            <strong class="text-light-primary tabular-nums">S/ 1,344.50</strong>
+          </div>
+          <div class="flex justify-between font-label text-label-sm text-light-on-surface-variant tabular-nums">
+            <span>Saldo Inicial: S/ 50.00</span>
+            <span>Ganancia Est.: S/ 312.40</span>
+          </div>
+          <div class="flex justify-between font-label text-label-sm text-light-on-surface-variant tabular-nums">
+            <span>Efectivo: S/ 680.00</span>
+            <span>Yape/Plin: S/ 664.50</span>
+          </div>
+          <div class="flex justify-between font-label text-label-sm text-on-success-container tabular-nums">
+            <span>Top: Menú (19 u.), Gaseosa (32 u.)</span>
+            <span>CUADRADO</span>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <button id="wa-share-btn" type="button" class="min-h-11 rounded-md bg-success-container text-on-success-container border border-success font-label text-label-lg inline-flex items-center justify-center gap-gutter-xs active:scale-95">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+            <span>WhatsApp</span>
+          </button>
+          <button id="pdf-btn" type="button" class="min-h-11 rounded-md bg-light-surface-container border border-light-outline-variant text-light-on-surface font-label text-label-lg inline-flex items-center justify-center gap-gutter-xs active:scale-95">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+            <span>PDF / Excel</span>
+          </button>
+        </div>
+      </article>
+
+      <!-- 2. Financial Credit Profile Preview + Semáforo de Crédito -->
+      <article class="rounded-lg bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <h2 class="font-title text-title-md text-light-on-surface">Perfil Financiero Crediticio</h2>
+          <span class="px-gutter-sm py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">MYPE</span>
+        </div>
+
+        <!-- Semáforo de Crédito -->
+        <div class="rounded-md bg-success-container border border-success p-gutter-sm flex items-center gap-gutter-sm">
+          <div class="flex items-center gap-1 shrink-0" aria-label="Semáforo en verde">
+            <span class="w-2.5 h-2.5 rounded-full bg-light-outline-variant"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-light-outline-variant"></span>
+            <span class="w-3 h-3 rounded-full bg-success"></span>
+          </div>
+          <span class="font-label text-label-sm text-on-success-container">Verde: 30 días continuos verificados — Listo para evaluar</span>
+        </div>
+
+        <p class="font-body text-body-md text-light-on-surface-variant">Ingresos mensuales verificados promedio: <strong class="text-light-on-surface tabular-nums">S/ 36,400.00</strong></p>
+
+        <label class="flex items-center justify-between gap-gutter-sm rounded-md bg-light-surface-container-low p-gutter-sm cursor-pointer">
+          <span class="font-label text-label-sm text-light-on-surface">Autorizo compartir con Cajas / Microfinancieras</span>
+          <input id="credit-consent" type="checkbox" checked class="w-5 h-5 rounded text-light-primary focus:ring-light-primary">
+        </label>
+
+        <button id="export-credit-btn" type="button" class="min-h-11 w-full rounded-md bg-light-primary text-light-on-primary font-label text-label-lg">Exportar Perfil Crediticio</button>
+      </article>
+
+      <!-- 3. Catalog & Inventory CRUD (Plan Pro) -->
+      <article class="rounded-lg bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 class="font-title text-title-md text-light-on-surface">Catálogo e Inventario (Pro)</h2>
+          <button id="open-add-prod-btn" type="button" class="px-gutter-sm py-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm">+ Agregar</button>
+        </div>
+
+        <div id="catalog-list" class="flex flex-col divide-y divide-light-outline-variant">
+          <!-- Populated dynamically with initial mock items -->
+        </div>
+      </article>
+
+      <!-- 4. Referral Program -->
+      <article class="rounded-lg bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <h2 class="font-title text-title-md text-light-on-surface">Invita a otro bodeguero</h2>
+          <span class="px-gutter-sm py-0.5 rounded-full bg-light-secondary-container text-light-primary font-label text-label-sm">+15 días Pro</span>
+        </div>
+        <p class="font-body text-body-md text-light-on-surface-variant">Comparte tu código <strong class="font-mono text-light-on-surface">DONPEPE-PRO</strong> y gana 15 días gratis de Plan Pro por cada bodega que se sume.</p>
+        <button id="share-ref-btn" type="button" class="min-h-11 w-full rounded-md bg-light-surface-container border border-light-outline-variant text-light-primary font-label text-label-lg inline-flex items-center justify-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">share</span>
+          <span>Compartir invitación por WhatsApp</span>
+        </button>
+      </article>
+
+      <!-- 5. Support, Tutorial & B2B Guild Panel -->
+      <section class="rounded-lg bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+        <h2 class="font-title text-title-md text-light-on-surface">Ayuda y Vista Gremial</h2>
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <button id="more-tut-btn" type="button" class="p-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant text-left flex flex-col gap-gutter-xs">
+            <span class="material-symbols-outlined text-light-primary" aria-hidden="true">play_circle</span>
+            <span class="font-label text-label-sm text-light-on-surface">Tutorial 1 min</span>
+          </button>
+          <button id="open-guild-btn" type="button" class="p-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant text-left flex flex-col gap-gutter-xs">
+            <span class="material-symbols-outlined text-light-primary" aria-hidden="true">groups</span>
+            <span class="font-label text-label-sm text-light-on-surface">Panel de Gremio</span>
+          </button>
+        </div>
+        <button id="support-btn" type="button" class="min-h-11 w-full rounded-md bg-light-surface-container border border-light-outline-variant text-light-on-surface font-label text-label-lg inline-flex items-center justify-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-on-success-container" aria-hidden="true">support_agent</span>
+          <span>Soporte por WhatsApp Business</span>
+        </button>
+      </section>
+    </main>
+
+    <!-- WhatsApp Preview Modal -->
+    <div id="wa-modal" class="hidden fixed inset-0 z-50 bg-light-on-surface/50 flex items-end justify-center">
+      <div class="w-full max-w-[390px] rounded-t-xl bg-light-surface p-gutter-xl flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h3 class="font-headline text-headline-md text-light-on-surface">Vista previa WhatsApp</h3>
+          <button id="close-wa-btn" type="button" aria-label="Cerrar" class="w-8 h-8 rounded-full bg-light-surface-container inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <pre class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-md font-mono text-label-sm text-light-on-surface whitespace-pre-wrap">*CIERRE BODEGA DON PEPE*
+Saldo Inicial: S/ 50.00
+Total: S/ 1,344.50 (121 ops)
+Ganancia Est.: S/ 312.40
+Efectivo: S/ 680.00 | Yape/Plin: S/ 664.50
+Gastos: -S/ 45.00
+Top: Menú (19u), Gaseosa (32u)
+Estado: CUADRADO (S/ 0.00)
+Hash: #EMP-9482-LIMA</pre>
+        <button id="send-wa-btn" type="button" class="min-h-12 w-full rounded-md bg-light-primary text-light-on-primary font-label text-label-lg">Enviar mensaje ahora</button>
+      </div>
+    </div>
+
+    <!-- Add/Edit Product Modal -->
+    <div id="prod-modal" class="hidden fixed inset-0 z-50 bg-light-on-surface/50 flex items-end justify-center">
+      <div class="w-full max-w-[390px] rounded-t-xl bg-light-surface p-gutter-xl flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <h3 id="prod-modal-title" class="font-headline text-headline-md text-light-on-surface">Agregar Producto</h3>
+          <button id="close-prod-btn" type="button" aria-label="Cerrar" class="w-8 h-8 rounded-full bg-light-surface-container inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <input id="p-name" type="text" placeholder="Nombre del producto" class="rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm font-body text-body-md">
+        <select id="p-cat" class="rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm font-body text-body-md">
+          <option value="Bebidas">Bebidas</option>
+          <option value="Abarrotes">Abarrotes</option>
+          <option value="Panadería">Panadería</option>
+          <option value="Limpieza">Limpieza</option>
+        </select>
+        <div class="grid grid-cols-3 gap-gutter-sm">
+          <div class="flex flex-col gap-1">
+            <label for="p-price" class="font-label text-label-sm text-light-on-surface-variant">Venta (S/)</label>
+            <input id="p-price" type="number" step="0.10" value="3.50" class="rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-sm py-gutter-sm font-mono text-body-md tabular-nums">
+          </div>
+          <div class="flex flex-col gap-1">
+            <label for="p-cost" class="font-label text-label-sm text-light-on-surface-variant">Costo (S/)</label>
+            <input id="p-cost" type="number" step="0.10" value="2.30" class="rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-sm py-gutter-sm font-mono text-body-md tabular-nums">
+          </div>
+          <div class="flex flex-col gap-1">
+            <label for="p-stock" class="font-label text-label-sm text-light-on-surface-variant">Stock</label>
+            <input id="p-stock" type="number" value="12" class="rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-sm py-gutter-sm font-mono text-body-md tabular-nums">
+          </div>
+        </div>
+        <button id="save-prod-btn" type="button" class="min-h-12 w-full rounded-md bg-light-primary text-light-on-primary font-label text-label-lg mt-gutter-xs">Guardar Producto</button>
+      </div>
+    </div>
+
+    <!-- B2B Guild Panel Modal -->
+    <div id="guild-modal" class="hidden fixed inset-0 z-50 bg-light-on-surface/50 flex items-end justify-center">
+      <div class="w-full max-w-[390px] rounded-t-xl bg-light-surface p-gutter-xl flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <div>
+            <span class="font-label text-label-sm text-light-primary">Vista Demo B2B</span>
+            <h3 class="font-headline text-headline-md text-light-on-surface">Panel de Gremio (Lima Sur)</h3>
+          </div>
+          <button id="close-guild-btn" type="button" aria-label="Cerrar" class="w-8 h-8 rounded-full bg-light-surface-container inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="border-b border-light-outline-variant font-label text-label-sm text-light-on-surface-variant">
+                <th class="py-gutter-xs pr-gutter-sm">Bodega</th>
+                <th class="py-gutter-xs pr-gutter-sm">Caja</th>
+                <th class="py-gutter-xs pr-gutter-sm">Ventas</th>
+                <th class="py-gutter-xs">OCR</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-light-outline-variant font-label text-label-sm tabular-nums">
+              <tr><td class="py-gutter-xs pr-gutter-sm">Don Pepe</td><td class="py-gutter-xs pr-gutter-sm text-on-success-container">Cuadrada</td><td class="py-gutter-xs pr-gutter-sm">S/ 1,344</td><td class="py-gutter-xs">49%</td></tr>
+              <tr><td class="py-gutter-xs pr-gutter-sm">San Martín</td><td class="py-gutter-xs pr-gutter-sm text-on-success-container">Abierta</td><td class="py-gutter-xs pr-gutter-sm">S/ 980</td><td class="py-gutter-xs">62%</td></tr>
+              <tr><td class="py-gutter-xs pr-gutter-sm">La Esquina</td><td class="py-gutter-xs pr-gutter-sm text-on-warning-container">Sobrante</td><td class="py-gutter-xs pr-gutter-sm">S/ 1,520</td><td class="py-gutter-xs">55%</td></tr>
+              <tr><td class="py-gutter-xs pr-gutter-sm">Mi Barrio</td><td class="py-gutter-xs pr-gutter-sm text-on-success-container">Cuadrada</td><td class="py-gutter-xs pr-gutter-sm">S/ 740</td><td class="py-gutter-xs">38%</td></tr>
+              <tr><td class="py-gutter-xs pr-gutter-sm">El Sol</td><td class="py-gutter-xs pr-gutter-sm text-light-error">Sin abrir</td><td class="py-gutter-xs pr-gutter-sm">S/ 0</td><td class="py-gutter-xs">41%</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- Toast -->
+    <div id="more-toast" class="hidden fixed bottom-[84px] left-1/2 -translate-x-1/2 z-40 w-[358px] rounded-md bg-light-on-surface text-light-surface px-gutter-lg py-gutter-md flex items-center gap-gutter-sm shadow-lg" role="status">
+      <span class="material-symbols-outlined text-success" aria-hidden="true">check_circle</span>
+      <span id="more-toast-msg" class="font-label text-label-lg">Listo</span>
+    </div>
+
+    <!-- Fixed Bottom Navigation Bar (4 Tabs) -->
+    <nav class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] z-30 bg-light-surface border-t border-light-outline-variant px-gutter-sm py-gutter-xs grid grid-cols-4 gap-gutter-xs" aria-label="Navegación principal">
+      <a href="../pos-vender/VenderPOS.html" class="min-h-[56px] rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low flex flex-col items-center justify-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">point_of_sale</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Vender</span>
+      </a>
+      <a href="../movimientos/Movimientos.html" class="min-h-[56px] rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low flex flex-col items-center justify-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">receipt_long</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Movimientos</span>
+      </a>
+      <a href="../cuadre-caja/CuadreCaja.html" class="min-h-[56px] rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low flex flex-col items-center justify-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">account_balance_wallet</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Cuadre</span>
+      </a>
+      <a href="../mas-reportes/MasReportes.html" aria-current="page" class="min-h-[56px] rounded-md bg-light-secondary-container text-light-primary flex flex-col items-center justify-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">grid_view</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Más</span>
+      </a>
+    </nav>
+  </div>
+
+  <script>
+    (function () {
+      try {
+        const savedRole = localStorage.getItem('emprendex_role');
+        if (savedRole) document.getElementById('active-role').textContent = savedRole;
+      } catch (e) {}
+
+      let products = [
+        { name: 'Gaseosa 500ml', cat: 'Bebidas', price: 3.50, cost: 2.30, stock: 24 },
+        { name: 'Arroz Costeño 1kg', cat: 'Abarrotes', price: 4.80, cost: 3.90, stock: 3 },
+        { name: 'Detergente 500g', cat: 'Limpieza', price: 6.50, cost: 4.80, stock: 4 }
+      ];
+      let editIdx = -1;
+
+      const catalogList = document.getElementById('catalog-list');
+      const prodModal = document.getElementById('prod-modal');
+      const waModal = document.getElementById('wa-modal');
+      const guildModal = document.getElementById('guild-modal');
+      const toast = document.getElementById('more-toast');
+      const toastMsg = document.getElementById('more-toast-msg');
+
+      function showToast(msg) {
+        toastMsg.textContent = msg;
+        toast.classList.remove('hidden');
+        setTimeout(() => toast.classList.add('hidden'), 2400);
+      }
+
+      function renderCatalog() {
+        catalogList.innerHTML = products.map((p, idx) => {
+          const margin = (p.price - p.cost).toFixed(2);
+          const lowBadge = p.stock <= 5
+            ? '<span class="px-1.5 py-0.5 rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm">Stock bajo (' + p.stock + ')</span>'
+            : '<span class="font-label text-label-sm text-light-on-surface-variant">Stock: ' + p.stock + '</span>';
+          return '<div class="py-gutter-sm flex items-center justify-between gap-gutter-sm">' +
+            '<div class="min-w-0">' +
+              '<div class="flex items-center gap-gutter-xs flex-wrap">' +
+                '<p class="font-label text-label-lg text-light-on-surface truncate">' + p.name + '</p>' +
+                '<span class="px-1.5 py-0.5 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">' + p.cat + '</span>' +
+              '</div>' +
+              '<div class="flex items-center gap-gutter-xs mt-0.5">' +
+                '<span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">Gan: S/ ' + margin + '</span>' +
+                lowBadge +
+              '</div>' +
+            '</div>' +
+            '<div class="flex items-center gap-gutter-xs shrink-0">' +
+              '<span class="font-title text-title-md text-light-primary tabular-nums">S/ ' + p.price.toFixed(2) + '</span>' +
+              '<button type="button" data-edit="' + idx + '" aria-label="Editar" class="w-8 h-8 rounded-md bg-light-surface-container inline-flex items-center justify-center"><span class="material-symbols-outlined text-body-md">edit</span></button>' +
+              '<button type="button" data-del="' + idx + '" aria-label="Eliminar" class="w-8 h-8 rounded-md bg-light-error-container text-light-on-error-container inline-flex items-center justify-center"><span class="material-symbols-outlined text-body-md">delete</span></button>' +
+            '</div>' +
+          '</div>';
+        }).join('');
+
+        catalogList.querySelectorAll('[data-edit]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            editIdx = parseInt(btn.dataset.edit, 10);
+            const p = products[editIdx];
+            document.getElementById('prod-modal-title').textContent = 'Editar Producto';
+            document.getElementById('p-name').value = p.name;
+            document.getElementById('p-cat').value = p.cat;
+            document.getElementById('p-price').value = p.price.toFixed(2);
+            document.getElementById('p-cost').value = p.cost.toFixed(2);
+            document.getElementById('p-stock').value = p.stock;
+            prodModal.classList.remove('hidden');
+          });
+        });
+
+        catalogList.querySelectorAll('[data-del]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const idx = parseInt(btn.dataset.del, 10);
+            products.splice(idx, 1);
+            renderCatalog();
+            showToast('Producto eliminado del catálogo');
+          });
+        });
+      }
+
+      renderCatalog();
+
+      document.getElementById('open-add-prod-btn').addEventListener('click', () => {
+        editIdx = -1;
+        document.getElementById('prod-modal-title').textContent = 'Agregar Producto';
+        document.getElementById('p-name').value = '';
+        prodModal.classList.remove('hidden');
+      });
+      document.getElementById('close-prod-btn').addEventListener('click', () => prodModal.classList.add('hidden'));
+      document.getElementById('save-prod-btn').addEventListener('click', () => {
+        const item = {
+          name: document.getElementById('p-name').value || 'Nuevo Producto',
+          cat: document.getElementById('p-cat').value,
+          price: parseFloat(document.getElementById('p-price').value) || 0,
+          cost: parseFloat(document.getElementById('p-cost').value) || 0,
+          stock: parseInt(document.getElementById('p-stock').value, 10) || 0
+        };
+        if (editIdx >= 0) products[editIdx] = item;
+        else products.unshift(item);
+        prodModal.classList.add('hidden');
+        renderCatalog();
+        showToast('Catálogo actualizado');
+      });
+
+      document.getElementById('wa-share-btn').addEventListener('click', () => waModal.classList.remove('hidden'));
+      document.getElementById('close-wa-btn').addEventListener('click', () => waModal.classList.add('hidden'));
+      document.getElementById('send-wa-btn').addEventListener('click', () => { waModal.classList.add('hidden'); showToast('Resumen enviado por WhatsApp'); });
+
+      document.getElementById('open-guild-btn').addEventListener('click', () => guildModal.classList.remove('hidden'));
+      document.getElementById('close-guild-btn').addEventListener('click', () => guildModal.classList.add('hidden'));
+
+      document.getElementById('pdf-btn').addEventListener('click', () => showToast('Reporte PDF/Excel listo'));
+      document.getElementById('export-credit-btn').addEventListener('click', () => showToast('Perfil crediticio exportado'));
+      document.getElementById('share-ref-btn').addEventListener('click', () => showToast('Enlace DONPEPE-PRO copiado para WhatsApp'));
+      document.getElementById('more-tut-btn').addEventListener('click', () => { window.location.href = '../pos-vender/VenderPOS.html'; });
+      document.getElementById('support-btn').addEventListener('click', () => showToast('Abriendo chat con Soporte EmprendeX'));
+    })();
+  </script>
+
+
+</body></html>

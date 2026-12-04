@@ -1,0 +1,6 @@
+{
+  "name": "EmprendeX — POS y Caja para Bodegas",
+  "description": "Punto de venta rápido, escáner OCR para Yape y Plin, control de movimientos y cuadre automático de caja para bodegas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

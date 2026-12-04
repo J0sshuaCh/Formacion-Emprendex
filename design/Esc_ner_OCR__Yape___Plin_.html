@@ -1,0 +1,370 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Escáner OCR — EmprendeX</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d699d71770aefc3f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#059669',
+        'on-success': '#1C1C1C',
+        'success-container': '#D1FAE5',
+        'on-success-container': '#065F46',
+        'yape': '#742284',
+        'on-yape': '#FFFFFF',
+        'yape-container': '#F3E8FF',
+        'on-yape-container': '#581C87',
+        'plin': '#0D9488',
+        'on-plin': '#1D1D1D',
+        'plin-container': '#CCFBF1',
+        'on-plin-container': '#115E59',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#00236F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1E3A8A',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#555D7E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D0D8FF',
+        'light-on-secondary-container': '#111A37',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F4F5F9',
+        'light-on-background': '#1A1B21',
+        'light-surface': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8F9FC',
+        'light-surface-container': '#EEEDF4',
+        'light-surface-container-high': '#E5E7F0',
+        'light-on-surface': '#1A1B21',
+        'light-on-surface-variant': '#444651',
+        'light-outline': '#757682',
+        'light-outline-variant': '#C5C5D3',
+        'dark-primary': '#B6C4FF',
+        'dark-on-primary': '#05297A',
+        'dark-primary-container': '#1E3A8A',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#BDC5EB',
+        'dark-on-secondary': '#262F4D',
+        'dark-secondary-container': '#3D4565',
+        'dark-on-secondary-container': '#EFF0FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121318',
+        'dark-on-background': '#E3E1E9',
+        'dark-surface': '#1A1B21',
+        'dark-surface-container-lowest': '#0D0E13',
+        'dark-surface-container-low': '#1A1B21',
+        'dark-surface-container': '#24252D',
+        'dark-surface-container-high': '#2F303A',
+        'dark-on-surface': '#E3E1E9',
+        'dark-on-surface-variant': '#C5C5D3',
+        'dark-outline': '#8F909D',
+        'dark-outline-variant': '#444651',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&amp;family=Mulish:wght@700;800&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-dark-background text-dark-on-background font-body">
+  <div class="min-h-screen w-full max-w-[390px] mx-auto bg-dark-background flex flex-col justify-between relative">
+
+    <!-- Top Contextual Bar -->
+    <header class="px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm z-20">
+      <a href="../pos-vender/VenderPOS.html" aria-label="Volver al POS" class="w-10 h-10 rounded-full bg-dark-surface-container text-dark-on-surface inline-flex items-center justify-center border border-dark-outline-variant">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">arrow_back</span>
+      </a>
+      <div class="flex flex-col items-center">
+        <h1 class="font-headline text-title-md text-dark-on-surface" data-design-text-token="title-md">Escáner OCR Digital</h1>
+        <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Yape • Plin • 30 fps</span>
+      </div>
+      <button id="flash-btn" type="button" aria-label="Linterna" aria-pressed="false" class="w-10 h-10 rounded-full bg-dark-surface-container text-dark-on-surface inline-flex items-center justify-center border border-dark-outline-variant">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">flashlight_on</span>
+      </button>
+    </header>
+
+    <!-- Camera Viewfinder -->
+    <main class="flex-1 px-page-margin flex flex-col items-center justify-center gap-gutter-lg">
+      <div class="w-full max-w-[310px] aspect-[3/4] rounded-xl bg-dark-surface-container-lowest border-2 border-dark-primary/70 relative flex flex-col items-center justify-center p-gutter-lg overflow-hidden">
+        <!-- Corner Guides -->
+        <div class="absolute top-3 left-3 w-7 h-7 border-t-4 border-l-4 border-plin rounded-tl-md"></div>
+        <div class="absolute top-3 right-3 w-7 h-7 border-t-4 border-r-4 border-plin rounded-tr-md"></div>
+        <div class="absolute bottom-3 left-3 w-7 h-7 border-b-4 border-l-4 border-plin rounded-bl-md"></div>
+        <div class="absolute bottom-3 right-3 w-7 h-7 border-b-4 border-r-4 border-plin rounded-br-md"></div>
+
+        <!-- Idle State -->
+        <div id="ocr-idle" class="flex flex-col items-center text-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-display-lg text-dark-primary" aria-hidden="true">document_scanner</span>
+          <p class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">Acerca el celular a 15 cm</p>
+          <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">Lectura automática de monto y código de operación en menos de 0.8s.</p>
+        </div>
+
+        <!-- Processing State (~0.8s) -->
+        <div id="ocr-processing" class="hidden flex flex-col items-center text-center gap-gutter-md">
+          <div class="w-12 h-12 rounded-full border-4 border-plin border-t-transparent animate-spin"></div>
+          <p class="font-title text-title-md text-dark-on-surface">Leyendo comprobante localmente...</p>
+          <span class="font-mono text-mono-md text-plin">Tesseract OCR • RAM</span>
+        </div>
+      </div>
+
+      <!-- Demo Simulation Buttons -->
+      <div class="w-full flex flex-col gap-gutter-sm">
+        <div class="w-full grid grid-cols-2 gap-gutter-sm">
+          <button id="sim-yape-btn" type="button" class="min-h-12 rounded-md bg-yape text-on-yape font-label text-label-lg px-gutter-md inline-flex items-center justify-center gap-gutter-xs active:scale-95 transition-transform">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">smartphone</span>
+            <span>Simular Yape</span>
+          </button>
+          <button id="sim-plin-btn" type="button" class="min-h-12 rounded-md bg-plin-container text-on-plin-container border border-plin font-label text-label-lg px-gutter-md inline-flex items-center justify-center gap-gutter-xs active:scale-95 transition-transform">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">qr_code_2</span>
+            <span>Simular Plin</span>
+          </button>
+        </div>
+        <button id="sim-fraud-btn" type="button" class="min-h-11 w-full rounded-md bg-light-error-container text-light-on-error-container border border-light-error font-label text-label-sm px-gutter-md inline-flex items-center justify-center gap-gutter-xs active:scale-95 transition-transform">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">gpp_maybe</span>
+          <span>Simular Comprobante Duplicado / Sospechoso</span>
+        </button>
+      </div>
+    </main>
+
+    <!-- Privacy Note Footer -->
+    <footer class="px-page-margin py-gutter-md text-center">
+      <p class="font-body text-label-sm text-dark-on-surface-variant inline-flex items-center justify-center gap-gutter-xs" data-design-text-token="label-sm">
+        <span class="material-symbols-outlined text-body-md text-success" aria-hidden="true">verified_user</span>
+        <span>Procesamiento efímero en RAM (Ley 29733): sin guardar foto</span>
+      </p>
+    </footer>
+
+    <!-- Bottom-Sheet Confirmation Modal -->
+    <div id="ocr-sheet" class="hidden fixed inset-0 z-40 bg-dark-surface-container-lowest/75 flex items-end justify-center">
+      <section class="w-full max-w-[390px] rounded-t-xl bg-light-surface text-light-on-surface p-gutter-xl flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <span id="sheet-status-badge" class="px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm inline-flex items-center gap-gutter-xs">
+            <span id="sheet-status-icon" class="material-symbols-outlined text-body-md" aria-hidden="true">check_circle</span>
+            <span id="sheet-status-text">Comprobante válido - No duplicado</span>
+          </span>
+          <button id="close-sheet-btn" type="button" aria-label="Cerrar" class="w-8 h-8 rounded-full bg-light-surface-container inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <!-- Anti-Fraud Red Alert (shown only on duplicate) -->
+        <div id="fraud-alert" class="hidden rounded-md bg-light-error-container border border-light-error p-gutter-md flex items-start gap-gutter-sm" role="alert">
+          <span class="material-symbols-outlined text-light-error shrink-0" aria-hidden="true">report</span>
+          <p class="font-label text-label-sm text-light-on-error-container">¡Alerta! El código de operación <span class="font-mono">OP-849201</span> ya fue registrado hoy a las 10:14 AM.</p>
+        </div>
+
+        <div class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <span class="font-label text-label-sm text-light-on-surface-variant">Billetera detectada</span>
+            <span id="sheet-wallet" class="px-gutter-sm py-gutter-xs rounded-full bg-yape-container text-on-yape-container font-label text-label-sm">Yape BCP</span>
+          </div>
+          <div class="flex items-baseline justify-between">
+            <span class="font-label text-label-sm text-light-on-surface-variant">Monto extraído</span>
+            <span id="sheet-amount" class="font-display text-display-lg-mobile text-light-primary tabular-nums">S/ 24.50</span>
+            <input id="sheet-amount-input" type="number" step="0.10" value="24.50" aria-label="Editar monto extraído" class="hidden w-32 rounded-md border border-light-primary bg-light-surface px-gutter-sm py-1 text-right font-display text-headline-lg text-light-primary tabular-nums">
+          </div>
+          <div class="flex items-center justify-between border-t border-light-outline-variant pt-gutter-sm">
+            <span class="font-label text-label-sm text-light-on-surface-variant">Código único</span>
+            <span id="sheet-op" class="font-mono text-mono-md text-light-on-surface tabular-nums">OP-849201</span>
+          </div>
+        </div>
+
+        <p class="font-body text-label-sm text-light-on-surface-variant text-center">
+          Procesamiento efímero en RAM (Ley 29733): no se almacena la foto.
+        </p>
+
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <button type="button" id="edit-amt-btn" class="min-h-12 rounded-md bg-light-surface-container border border-light-outline-variant text-light-on-surface font-label text-label-lg inline-flex items-center justify-center">Editar monto</button>
+          <button type="button" id="confirm-ocr-btn" class="min-h-12 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg inline-flex items-center justify-center">Confirmar y Guardar</button>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const idleEl = document.getElementById('ocr-idle');
+      const procEl = document.getElementById('ocr-processing');
+      const sheet = document.getElementById('ocr-sheet');
+      const walletEl = document.getElementById('sheet-wallet');
+      const amtEl = document.getElementById('sheet-amount');
+      const amtInput = document.getElementById('sheet-amount-input');
+      const editAmtBtn = document.getElementById('edit-amt-btn');
+      const opEl = document.getElementById('sheet-op');
+      const fraudAlert = document.getElementById('fraud-alert');
+      const statusBadge = document.getElementById('sheet-status-badge');
+      const statusIcon = document.getElementById('sheet-status-icon');
+      const statusText = document.getElementById('sheet-status-text');
+      const confirmBtn = document.getElementById('confirm-ocr-btn');
+
+      function playCashBeep() {
+        try {
+          const ctx = new (window.AudioContext || window.webkitAudioContext)();
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(880, ctx.currentTime);
+          osc.frequency.exponentialRampToValueAtTime(1320, ctx.currentTime + 0.12);
+          gain.gain.setValueAtTime(0.15, ctx.currentTime);
+          gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.25);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start();
+          osc.stop(ctx.currentTime + 0.26);
+        } catch (e) {}
+      }
+
+      function runSim(wallet, amount, opCode, isYape, isFraud) {
+        idleEl.classList.add('hidden');
+        procEl.classList.remove('hidden');
+        setTimeout(() => {
+          procEl.classList.add('hidden');
+          idleEl.classList.remove('hidden');
+          walletEl.textContent = wallet;
+          walletEl.className = isYape
+            ? 'px-gutter-sm py-gutter-xs rounded-full bg-yape-container text-on-yape-container font-label text-label-sm'
+            : 'px-gutter-sm py-gutter-xs rounded-full bg-plin-container text-on-plin-container font-label text-label-sm';
+          amtEl.textContent = amount;
+          amtEl.classList.remove('hidden');
+          amtInput.classList.add('hidden');
+          amtInput.value = amount.replace('S/ ', '');
+          editAmtBtn.textContent = 'Editar monto';
+          opEl.textContent = opCode;
+
+          if (isFraud) {
+            fraudAlert.classList.remove('hidden');
+            statusBadge.className = 'px-gutter-sm py-gutter-xs rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm inline-flex items-center gap-gutter-xs';
+            statusIcon.textContent = 'error';
+            statusText.textContent = 'Duplicado bloqueado';
+            confirmBtn.disabled = true;
+            confirmBtn.classList.add('opacity-40', 'pointer-events-none');
+            editAmtBtn.disabled = true;
+            editAmtBtn.classList.add('opacity-40', 'pointer-events-none');
+          } else {
+            fraudAlert.classList.add('hidden');
+            statusBadge.className = 'px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm inline-flex items-center gap-gutter-xs';
+            statusIcon.textContent = 'check_circle';
+            statusText.textContent = 'Comprobante válido - No duplicado';
+            confirmBtn.disabled = false;
+            confirmBtn.classList.remove('opacity-40', 'pointer-events-none');
+            editAmtBtn.disabled = false;
+            editAmtBtn.classList.remove('opacity-40', 'pointer-events-none');
+          }
+          sheet.classList.remove('hidden');
+        }, 800);
+      }
+
+      editAmtBtn.addEventListener('click', () => {
+        const isEditing = !amtInput.classList.contains('hidden');
+        if (!isEditing) {
+          amtEl.classList.add('hidden');
+          amtInput.classList.remove('hidden');
+          amtInput.focus();
+          editAmtBtn.textContent = 'Aplicar monto';
+        } else {
+          const val = parseFloat(amtInput.value) || 0;
+          amtEl.textContent = 'S/ ' + val.toFixed(2);
+          amtInput.classList.add('hidden');
+          amtEl.classList.remove('hidden');
+          editAmtBtn.textContent = 'Editar monto';
+        }
+      });
+
+      document.getElementById('sim-yape-btn').addEventListener('click', () => {
+        runSim('Yape BCP', 'S/ 24.50', 'OP-849201', true, false);
+      });
+      document.getElementById('sim-plin-btn').addEventListener('click', () => {
+        runSim('Plin Interbank', 'S/ 18.00', 'OP-512094', false, false);
+      });
+      document.getElementById('sim-fraud-btn').addEventListener('click', () => {
+        runSim('Yape BCP', 'S/ 24.50', 'OP-849201', true, true);
+      });
+      document.getElementById('close-sheet-btn').addEventListener('click', () => {
+        sheet.classList.add('hidden');
+      });
+
+      confirmBtn.addEventListener('click', () => {
+        playCashBeep();
+        confirmBtn.textContent = '¡Guardado!';
+        setTimeout(() => { window.location.href = '../movimientos/Movimientos.html'; }, 350);
+      });
+
+      const flashBtn = document.getElementById('flash-btn');
+      flashBtn.addEventListener('click', () => {
+        const active = flashBtn.getAttribute('aria-pressed') === 'true';
+        flashBtn.setAttribute('aria-pressed', active ? 'false' : 'true');
+        flashBtn.classList.toggle('bg-warning-container');
+        flashBtn.classList.toggle('text-on-warning-container');
+      });
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,351 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cuadre de Caja — EmprendeX</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d699d71770aefc3f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#059669',
+        'on-success': '#1C1C1C',
+        'success-container': '#D1FAE5',
+        'on-success-container': '#065F46',
+        'yape': '#742284',
+        'on-yape': '#FFFFFF',
+        'yape-container': '#F3E8FF',
+        'on-yape-container': '#581C87',
+        'plin': '#0D9488',
+        'on-plin': '#1D1D1D',
+        'plin-container': '#CCFBF1',
+        'on-plin-container': '#115E59',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#00236F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1E3A8A',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#555D7E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D0D8FF',
+        'light-on-secondary-container': '#111A37',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F4F5F9',
+        'light-on-background': '#1A1B21',
+        'light-surface': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8F9FC',
+        'light-surface-container': '#EEEDF4',
+        'light-surface-container-high': '#E5E7F0',
+        'light-on-surface': '#1A1B21',
+        'light-on-surface-variant': '#444651',
+        'light-outline': '#757682',
+        'light-outline-variant': '#C5C5D3',
+        'dark-primary': '#B6C4FF',
+        'dark-on-primary': '#05297A',
+        'dark-primary-container': '#1E3A8A',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#BDC5EB',
+        'dark-on-secondary': '#262F4D',
+        'dark-secondary-container': '#3D4565',
+        'dark-on-secondary-container': '#EFF0FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121318',
+        'dark-on-background': '#E3E1E9',
+        'dark-surface': '#1A1B21',
+        'dark-surface-container-lowest': '#0D0E13',
+        'dark-surface-container-low': '#1A1B21',
+        'dark-surface-container': '#24252D',
+        'dark-surface-container-high': '#2F303A',
+        'dark-on-surface': '#E3E1E9',
+        'dark-on-surface-variant': '#C5C5D3',
+        'dark-outline': '#8F909D',
+        'dark-outline-variant': '#444651',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&amp;family=Mulish:wght@700;800&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body">
+  <div class="min-h-screen w-full max-w-[390px] mx-auto bg-light-background flex flex-col">
+
+    <!-- Fixed Top Header (Shell Parity) -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm min-w-0">
+        <div class="w-9 h-9 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">storefront</span>
+        </div>
+        <div class="flex flex-col min-w-0">
+          <span class="font-headline text-title-md text-light-on-surface truncate" data-design-text-token="title-md">Bodega Don Pepe</span>
+          <a href="../login-acceso/AccesoRapido.html" class="font-label text-label-sm text-light-primary inline-flex items-center gap-gutter-xs" data-design-text-token="label-sm">
+            <span id="active-role">Dueño</span>
+            <span class="material-symbols-outlined text-label-sm" aria-hidden="true">swap_horiz</span>
+          </a>
+        </div>
+      </div>
+
+      <button id="conn-toggle" type="button" data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm inline-flex items-center gap-gutter-xs shrink-0">
+        <span class="w-2 h-2 rounded-full bg-success"></span>
+        <span data-design-text-token="label-sm">En línea</span>
+      </button>
+    </header>
+
+    <!-- Main Cash Reconciliation Content -->
+    <main class="flex-1 px-page-margin pt-gutter-md pb-[92px] flex flex-col gap-gutter-md">
+      <h1 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Cuadre Automático de Caja</h1>
+
+      <!-- Expected Cash Breakdown -->
+      <section class="rounded-lg bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <span class="font-body text-body-md text-light-on-surface-variant">(+) Saldo Inicial en Caja</span>
+          <span id="opening-cash-val" class="font-title text-title-md text-light-on-surface tabular-nums">S/ 50.00</span>
+        </div>
+        <div class="flex items-center justify-between">
+          <span class="font-body text-body-md text-light-on-surface-variant">(+) Ventas en Efectivo</span>
+          <span class="font-title text-title-md text-light-on-surface tabular-nums">S/ 680.00</span>
+        </div>
+        <div class="flex items-center justify-between">
+          <span class="font-body text-body-md text-light-on-surface-variant">(-) Gastos de Caja Chica</span>
+          <span class="font-title text-title-md text-light-error tabular-nums">-S/ 45.00</span>
+        </div>
+        <div class="flex items-center justify-between border-t border-light-outline-variant pt-gutter-sm">
+          <span class="font-title text-title-md text-light-on-surface">(=) Efectivo esperado</span>
+          <span id="expected-cash-val" class="font-headline text-headline-lg text-light-primary tabular-nums">S/ 685.00</span>
+        </div>
+        <div class="rounded-md bg-light-surface-container-low p-gutter-sm flex items-center justify-between gap-gutter-xs mt-gutter-xs">
+          <span class="font-label text-label-sm text-light-on-surface-variant inline-flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">info</span>
+            Yape y Plin (verificado)
+          </span>
+          <span class="font-label text-label-lg text-light-on-surface tabular-nums">S/ 664.50</span>
+        </div>
+      </section>
+
+      <!-- Physical Cash Input & Tolerance -->
+      <section class="rounded-lg bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <label for="counted-cash" class="font-title text-title-md text-light-on-surface">Efectivo contado (S/)</label>
+          <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">Tolerancia: ±S/ <input id="tolerance-input" type="number" step="0.50" value="2.00" aria-label="Margen de tolerancia" class="w-12 rounded-sm border border-light-outline-variant bg-light-surface-container-low px-1 py-0.5 text-center font-mono text-label-sm tabular-nums"></span>
+        </div>
+        <input id="counted-cash" type="number" step="0.10" value="685.00" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-md font-display text-display-lg-mobile text-light-on-surface tabular-nums focus:border-light-primary focus:ring-light-primary">
+        <div class="flex flex-wrap items-center gap-gutter-xs">
+          <button type="button" data-val="685.00" class="preset-cash px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface font-label text-label-sm tabular-nums">Exacto</button>
+          <button type="button" data-val="686.50" class="preset-cash px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface font-label text-label-sm tabular-nums">Tolerancia</button>
+          <button type="button" data-val="700.00" class="preset-cash px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface font-label text-label-sm tabular-nums">Sobrante</button>
+          <button type="button" data-val="660.00" class="preset-cash px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface font-label text-label-sm tabular-nums">Faltante</button>
+        </div>
+
+        <button id="calc-cuadre-btn" type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="min-h-12 w-full rounded-md bg-light-primary text-light-on-primary font-label text-label-lg mt-gutter-xs hover:bg-light-primary-container active:scale-95 transition-colors duration-state-change">
+          Realizar Cuadre de Caja
+        </button>
+      </section>
+
+      <!-- Result Card -->
+      <section id="result-card" class="rounded-lg bg-success-container border border-success p-gutter-lg flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span id="result-icon" class="material-symbols-outlined text-headline-lg text-on-success-container" aria-hidden="true">check_circle</span>
+          <div class="flex flex-col">
+            <span id="result-title" class="font-headline text-headline-md text-on-success-container">CUADRADO</span>
+            <span id="result-sub" class="font-body text-body-md text-on-success-container">Caja exacta al cierre</span>
+          </div>
+        </div>
+        <span id="result-diff" class="font-headline text-headline-md text-on-success-container tabular-nums">S/ 0.00</span>
+      </section>
+
+      <!-- Discrepancy Recommendations (shown when |diff| > tolerance) -->
+      <section id="reco-card" class="hidden rounded-lg bg-light-error-container border border-light-error p-gutter-lg flex flex-col gap-gutter-xs">
+        <div class="flex items-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-light-error" aria-hidden="true">checklist</span>
+          <h2 class="font-title text-title-md text-light-on-error-container">Qué revisar antes de cerrar</h2>
+        </div>
+        <ol class="font-body text-body-md text-light-on-error-container flex flex-col gap-gutter-xs list-decimal pl-4">
+          <li>Verifica si retiraste efectivo para gastos de Caja Chica sin registrar.</li>
+          <li>Revisa los últimos cobros en Yape/Plin por si alguno se registró como Efectivo.</li>
+          <li>Revisa vueltos recientes de billetes grandes.</li>
+        </ol>
+      </section>
+
+      <!-- Generate Closing Report CTA -->
+      <a href="../mas-reportes/MasReportes.html" class="min-h-12 w-full rounded-md bg-light-surface border border-light-outline-variant text-light-primary font-label text-label-lg inline-flex items-center justify-center gap-gutter-xs hover:bg-light-surface-container-low">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">summarize</span>
+        <span>Generar Reporte de Cierre</span>
+      </a>
+    </main>
+
+    <!-- Fixed Bottom Navigation Bar (4 Tabs) -->
+    <nav class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] z-30 bg-light-surface border-t border-light-outline-variant px-gutter-sm py-gutter-xs grid grid-cols-4 gap-gutter-xs" aria-label="Navegación principal">
+      <a href="../pos-vender/VenderPOS.html" class="min-h-[56px] rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low flex flex-col items-center justify-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">point_of_sale</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Vender</span>
+      </a>
+      <a href="../movimientos/Movimientos.html" class="min-h-[56px] rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low flex flex-col items-center justify-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">receipt_long</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Movimientos</span>
+      </a>
+      <a href="../cuadre-caja/CuadreCaja.html" aria-current="page" class="min-h-[56px] rounded-md bg-light-secondary-container text-light-primary flex flex-col items-center justify-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">account_balance_wallet</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Cuadre</span>
+      </a>
+      <a href="../mas-reportes/MasReportes.html" class="min-h-[56px] rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low flex flex-col items-center justify-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">grid_view</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Más</span>
+      </a>
+    </nav>
+  </div>
+
+  <script>
+    (function () {
+      let openingCash = 50.00;
+      try {
+        const savedRole = localStorage.getItem('emprendex_role');
+        if (savedRole) document.getElementById('active-role').textContent = savedRole;
+        const savedOpening = parseFloat(localStorage.getItem('emprendex_opening_cash'));
+        if (!isNaN(savedOpening)) openingCash = savedOpening;
+      } catch (e) {}
+
+      const EXPECTED = openingCash + 680.00 - 45.00;
+      document.getElementById('opening-cash-val').textContent = 'S/ ' + openingCash.toFixed(2);
+      document.getElementById('expected-cash-val').textContent = 'S/ ' + EXPECTED.toFixed(2);
+
+      const input = document.getElementById('counted-cash');
+      input.value = EXPECTED.toFixed(2);
+      const tolInput = document.getElementById('tolerance-input');
+      const card = document.getElementById('result-card');
+      const icon = document.getElementById('result-icon');
+      const title = document.getElementById('result-title');
+      const sub = document.getElementById('result-sub');
+      const diffEl = document.getElementById('result-diff');
+      const recoCard = document.getElementById('reco-card');
+
+      function evaluate() {
+        const counted = parseFloat(input.value) || 0;
+        const tolerance = parseFloat(tolInput.value) || 2.00;
+        const diff = counted - EXPECTED;
+        const absDiff = Math.abs(diff);
+
+        if (absDiff < 0.01) {
+          card.className = 'rounded-lg bg-success-container border border-success p-gutter-lg flex items-center justify-between gap-gutter-md';
+          icon.className = 'material-symbols-outlined text-headline-lg text-on-success-container';
+          icon.textContent = 'check_circle';
+          title.className = 'font-headline text-headline-md text-on-success-container';
+          title.textContent = 'CUADRADO';
+          sub.className = 'font-body text-body-md text-on-success-container';
+          sub.textContent = 'Caja exacta al cierre';
+          diffEl.className = 'font-headline text-headline-md text-on-success-container tabular-nums';
+          diffEl.textContent = 'S/ 0.00';
+          recoCard.classList.add('hidden');
+        } else if (absDiff <= tolerance) {
+          card.className = 'rounded-lg bg-success-container border border-success p-gutter-lg flex items-center justify-between gap-gutter-md';
+          icon.className = 'material-symbols-outlined text-headline-lg text-on-success-container';
+          icon.textContent = 'check_circle';
+          title.className = 'font-headline text-headline-md text-on-success-container';
+          title.textContent = 'EN TOLERANCIA';
+          sub.className = 'font-body text-body-md text-on-success-container';
+          sub.textContent = 'Dentro de ±S/ ' + tolerance.toFixed(2);
+          diffEl.className = 'font-headline text-headline-md text-on-success-container tabular-nums';
+          diffEl.textContent = (diff > 0 ? '+S/ ' : '-S/ ') + absDiff.toFixed(2);
+          recoCard.classList.add('hidden');
+        } else if (diff > 0) {
+          card.className = 'rounded-lg bg-warning-container border border-warning p-gutter-lg flex items-center justify-between gap-gutter-md';
+          icon.className = 'material-symbols-outlined text-headline-lg text-on-warning-container';
+          icon.textContent = 'trending_up';
+          title.className = 'font-headline text-headline-md text-on-warning-container';
+          title.textContent = 'SOBRANTE';
+          sub.className = 'font-body text-body-md text-on-warning-container';
+          sub.textContent = 'Supera tolerancia de ±S/ ' + tolerance.toFixed(2);
+          diffEl.className = 'font-headline text-headline-md text-on-warning-container tabular-nums';
+          diffEl.textContent = '+S/ ' + diff.toFixed(2);
+          recoCard.classList.remove('hidden');
+        } else {
+          card.className = 'rounded-lg bg-light-error-container border border-light-error p-gutter-lg flex items-center justify-between gap-gutter-md';
+          icon.className = 'material-symbols-outlined text-headline-lg text-light-on-error-container';
+          icon.textContent = 'error';
+          title.className = 'font-headline text-headline-md text-light-on-error-container';
+          title.textContent = 'FALTANTE';
+          sub.className = 'font-body text-body-md text-light-on-error-container';
+          sub.textContent = 'Supera tolerancia de ±S/ ' + tolerance.toFixed(2);
+          diffEl.className = 'font-headline text-headline-md text-light-on-error-container tabular-nums';
+          diffEl.textContent = '-S/ ' + absDiff.toFixed(2);
+          recoCard.classList.remove('hidden');
+        }
+      }
+
+      document.getElementById('calc-cuadre-btn').addEventListener('click', evaluate);
+      document.querySelectorAll('.preset-cash').forEach(btn => {
+        btn.addEventListener('click', () => {
+          input.value = btn.dataset.val;
+          evaluate();
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
