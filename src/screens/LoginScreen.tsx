@@ -180,7 +180,7 @@ export const LoginScreen: React.FC<LoginScreenProps> = ({
               </div>
               <div className="rounded-lg bg-light-surface border border-light-outline-variant p-4 flex flex-col gap-1">
                 <span className="font-label text-label-sm text-light-on-surface-variant">
-                  PIN de demostración
+                  PIN de acceso
                 </span>
                 <span className="font-mono text-headline-md text-light-on-surface tabular-nums">
                   1234
@@ -270,7 +270,7 @@ export const LoginScreen: React.FC<LoginScreenProps> = ({
               </div>
               {pinError && (
                 <p className="font-label text-label-sm text-light-error" role="alert">
-                  PIN incorrecto. Usa 1234 para la demo.
+                  PIN incorrecto. Usa 1234.
                 </p>
               )}
             </div>
@@ -322,7 +322,7 @@ export const LoginScreen: React.FC<LoginScreenProps> = ({
               <span className="material-symbols-outlined text-title-md" aria-hidden="true">
                 bolt
               </span>
-              <span>Acceso rápido demo: PIN 1234</span>
+              <span>Acceso rápido: PIN 1234</span>
             </button>
 
             <button

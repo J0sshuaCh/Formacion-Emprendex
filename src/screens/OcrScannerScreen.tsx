@@ -161,7 +161,7 @@ export const OcrScannerScreen: React.FC<OcrScannerScreenProps> = ({
           </button>
         </header>
 
-        {/* Camera Viewfinder + Simulation Controls */}
+        {/* Camera Viewfinder + Capture Controls */}
         <main className="flex-1 px-page-margin py-4 flex flex-col lg:flex-row items-center justify-center gap-gutter-lg lg:gap-10">
           {/* Viewfinder Frame */}
           <div
@@ -205,10 +205,10 @@ export const OcrScannerScreen: React.FC<OcrScannerScreenProps> = ({
             )}
           </div>
 
-          {/* Demo Simulation Buttons */}
+          {/* Capture Buttons */}
           <div className="w-full max-w-[360px] flex flex-col gap-gutter-sm">
             <p className="hidden lg:block font-label text-label-sm text-dark-on-surface-variant mb-1">
-              Prueba de lectura instantánea y detección antifraude:
+              Lectura instantánea y detección antifraude:
             </p>
             <div className="w-full grid grid-cols-2 gap-gutter-sm">
               <button
@@ -220,7 +220,7 @@ export const OcrScannerScreen: React.FC<OcrScannerScreenProps> = ({
                 <span className="material-symbols-outlined text-title-md" aria-hidden="true">
                   smartphone
                 </span>
-                <span>Simular Yape</span>
+                <span>Escanear Yape</span>
               </button>
 
               <button
@@ -232,7 +232,7 @@ export const OcrScannerScreen: React.FC<OcrScannerScreenProps> = ({
                 <span className="material-symbols-outlined text-title-md" aria-hidden="true">
                   qr_code_2
                 </span>
-                <span>Simular Plin</span>
+                <span>Escanear Plin</span>
               </button>
             </div>
 
@@ -245,7 +245,7 @@ export const OcrScannerScreen: React.FC<OcrScannerScreenProps> = ({
               <span className="material-symbols-outlined text-title-md" aria-hidden="true">
                 gpp_maybe
               </span>
-              <span>Simular Comprobante Duplicado / Sospechoso</span>
+              <span>Comprobante Duplicado / Sospechoso</span>
             </button>
           </div>
         </main>

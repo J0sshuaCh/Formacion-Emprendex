@@ -628,7 +628,7 @@ Hash: #EMP-9482-LIMA`;
             <div className="flex items-center justify-between">
               <div>
                 <span className="font-label text-label-sm text-light-primary">
-                  Vista Demo B2B
+                  Vista B2B
                 </span>
                 <h3 id="guild-modal-title" className="font-headline text-headline-md text-light-on-surface">
                   Panel de Gremio (Lima Sur)
